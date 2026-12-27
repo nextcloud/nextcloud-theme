@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2025 Nextcloud GmbH and Nextcloud contributors
+# SPDX-License-Identifier: MIT
+f6872b1c1bc4b11e1c8e3387032e9ea9 block-unconventional-commits.yml
+9dad14cb3593202357410f219a1e1e1d dependabot-approve-merge.yml
+0ff0efd6f3f30dba409986cfa0855be3 fixup.yml
+e51c2e19a3f71eb21dbe34048aa33d86 lint-php-cs.yml
+5876e5c57a6f6df7d13e1754960f1dea lint-php.yml
+24eeefce30ee7ccc4c1b14c41b8adbeb npm-build.yml
+af807299ccbec9756fe722607648bd46 psalm.yml
+b98678f4eb572e57fe3e06eee6196b0c sync-workflow-templates.yml
